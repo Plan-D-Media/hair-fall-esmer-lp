@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/hair-fall-treatment",
+      "destination": "/hair-fall-treatment.html"
+    }
+  ]
+}
