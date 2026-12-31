@@ -1897,3 +1897,7 @@ h2.on-dark em { color: var(--peach-200) }
 @media (min-width: 1024px) {
   .treat-grid-3 .treat-grid { grid-template-columns: repeat(3, minmax(0, 1fr)) }
 }
+
+/* Hair fall page, Hair Transplant plan: the consultation photo is landscape,
+   so the 4:5 crop is moved onto the doctor instead of cutting both faces. */
+.plan-photo--consult .photo { object-position: 80% center }
